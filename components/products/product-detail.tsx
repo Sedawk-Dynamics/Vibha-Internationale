@@ -3,8 +3,8 @@
 import { Download, FileText, BadgeCheck, ExternalLink, ShoppingBag, Sparkles } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
-import { ProductGallery } from "@/components/product-gallery"
-import { RequestQuoteDialog } from "@/components/request-quote-dialog"
+import { ProductGallery } from "@/components/products/product-gallery"
+import { RequestQuoteDialog } from "@/components/common/request-quote-dialog"
 import {
   getProductBrand,
   getProductMarketplaces,

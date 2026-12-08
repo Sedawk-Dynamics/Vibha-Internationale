@@ -23,7 +23,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
-import { Captcha, useCaptcha } from "@/components/captcha"
+import { Captcha, useCaptcha } from "@/components/common/captcha"
 
 interface RequestQuoteDialogProps {
   /** Pre-fill the "Product of Interest" field (e.g. when opened from a product page) */

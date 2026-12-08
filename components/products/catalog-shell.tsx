@@ -7,7 +7,9 @@ import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import { catalog, type CatalogNode } from "@/lib/products"
 
-export type Crumb = { label: string; href?: string }
+import type { Crumb } from "@/components/common/page-banner"
+
+export type { Crumb }
 
 interface CatalogShellProps {
   crumbs: Crumb[]

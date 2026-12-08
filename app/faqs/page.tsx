@@ -1,10 +1,16 @@
-import Link from "next/link"
+import type { Metadata } from "next"
 import Image from "next/image"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-import { Button } from "@/components/ui/button"
-import { MessageCircle } from "lucide-react"
-import { PageBanner } from "@/components/page-banner"
+import { PageBanner } from "@/components/common/page-banner"
+import { Section } from "@/components/common/section"
+import { CtaSection } from "@/components/common/cta-section"
+import { LinkButton } from "@/components/common/link-button"
 import { Reveal, RevealStagger, RevealItem } from "@/components/motion/reveal"
+
+export const metadata: Metadata = {
+  title: "FAQ's",
+  description: "Answers to common questions about Vibha Internationale brazing products, orders, delivery and support.",
+}
 
 const faqs = [
   {
@@ -79,7 +85,7 @@ const highlights = [
 
 export default function FAQsPage() {
   return (
-    <div className="bg-background text-foreground">
+    <>
       <PageBanner
         title="Frequently Asked Questions"
         subtitle="Find answers to common questions about our products and services"
@@ -87,63 +93,53 @@ export default function FAQsPage() {
         crumbs={[{ label: "FAQ's" }]}
       />
 
-      <section className="py-16">
-        <div className="container mx-auto px-4 max-w-4xl">
-          <RevealStagger
-            staggerChildren={0.1}
-            className="grid md:grid-cols-3 gap-6 mb-12"
-          >
-            {highlights.map((item) => (
-              <RevealItem key={item.title}>
-                <div className="text-center group">
-                  <div className="relative aspect-video rounded-lg overflow-hidden mb-3 shadow-md">
-                    <Image
-                      src={item.image}
-                      alt={item.title}
-                      fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                  </div>
-                  <h3 className="font-bold text-foreground">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+      <Section containerClassName="max-w-4xl">
+        <RevealStagger staggerChildren={0.1} className="grid sm:grid-cols-3 gap-6 mb-12">
+          {highlights.map((item) => (
+            <RevealItem key={item.title}>
+              <div className="group text-center">
+                <div className="relative mb-3 aspect-video overflow-hidden rounded-xl shadow-md">
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    sizes="(min-width: 640px) 30vw, 100vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
                 </div>
-              </RevealItem>
+                <h3 className="font-bold text-foreground">{item.title}</h3>
+                <p className="text-sm text-muted-foreground">{item.desc}</p>
+              </div>
+            </RevealItem>
+          ))}
+        </RevealStagger>
+
+        <Reveal>
+          <Accordion type="single" collapsible className="space-y-4">
+            {faqs.map((faq, index) => (
+              <AccordionItem
+                key={faq.question}
+                value={`item-${index}`}
+                className="rounded-xl border border-border bg-card px-6 shadow-sm transition-shadow hover:shadow-md"
+              >
+                <AccordionTrigger className="py-5 text-left hover:no-underline">
+                  <span className="font-bold text-foreground">{faq.question}</span>
+                </AccordionTrigger>
+                <AccordionContent className="pb-5 leading-relaxed text-muted-foreground">{faq.answer}</AccordionContent>
+              </AccordionItem>
             ))}
-          </RevealStagger>
+          </Accordion>
+        </Reveal>
+      </Section>
 
-          <Reveal>
-            <Accordion type="single" collapsible className="space-y-4">
-              {faqs.map((faq, index) => (
-                <AccordionItem
-                  key={index}
-                  value={`item-${index}`}
-                  className="bg-card border border-border rounded-lg px-6 shadow-sm hover:shadow-md transition-shadow"
-                >
-                  <AccordionTrigger className="text-left hover:no-underline py-5">
-                    <span className="font-bold text-foreground">{faq.question}</span>
-                  </AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground leading-relaxed pb-5">
-                    {faq.answer}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
-          </Reveal>
-
-          <Reveal>
-            <div className="mt-16 bg-linear-to-br from-vibha-teal to-vibha-purple rounded-2xl p-8 text-center text-white shadow-xl">
-              <MessageCircle className="h-12 w-12 mx-auto mb-4" />
-              <h2 className="text-2xl font-bold mb-4">Still Have Questions?</h2>
-              <p className="mb-6 text-white/90">
-                Our team is here to help. Contact us for personalized assistance with your brazing needs.
-              </p>
-              <Button asChild size="lg" className="bg-white text-vibha-teal hover:bg-white/90 font-bold hover:scale-105 transition-transform">
-                <Link href="/contact">Contact Us</Link>
-              </Button>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-    </div>
+      <CtaSection
+        title="Still Have Questions?"
+        description="Our team is here to help. Contact us for personalized assistance with your brazing needs."
+      >
+        <LinkButton href="/contact" variant="light">
+          Contact Us
+        </LinkButton>
+      </CtaSection>
+    </>
   )
 }

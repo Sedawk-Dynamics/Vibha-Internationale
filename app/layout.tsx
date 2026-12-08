@@ -2,24 +2,23 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
-import { Navbar } from "@/components/navbar"
-import { Footer } from "@/components/footer"
-import { WhatsAppButton } from "@/components/whatsapp-button"
-import { ThemeProvider } from "@/components/theme-provider"
-import { TopProgress } from "@/components/top-progress"
+import { Navbar } from "@/components/layout/navbar"
+import { Footer } from "@/components/layout/footer"
+import { WhatsAppButton } from "@/components/layout/whatsapp-button"
+import { ThemeProvider } from "@/components/layout/theme-provider"
+import { TopProgress } from "@/components/layout/top-progress"
+import { Toaster } from "@/components/ui/sonner"
 
 export const metadata: Metadata = {
-  title: "Vibha Internationale - Premier Industrial Brazing Solutions",
+  title: {
+    default: "Vibha Internationale - Premier Industrial Brazing Solutions",
+    template: "%s | Vibha Internationale",
+  },
   description:
     "Leading supplier of aluminum brazing, copper brazing, and industrial cleaning chemicals. Trusted by industries worldwide for quality brazing materials and equipment.",
   keywords: "aluminum brazing, copper brazing, industrial chemicals, brazing rods, brazing wire, export",
-  generator: "v0.app",
   icons: {
-    icon: [
-      {
-        url: "/vibha-logo.png",
-      },
-    ],
+    icon: [{ url: "/vibha-logo.png" }],
   },
 }
 
@@ -42,6 +41,7 @@ export default function RootLayout({
           <main className="min-h-screen">{children}</main>
           <Footer />
           <WhatsAppButton />
+          <Toaster position="bottom-center" />
           <Analytics />
         </ThemeProvider>
       </body>

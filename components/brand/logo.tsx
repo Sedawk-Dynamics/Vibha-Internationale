@@ -36,7 +36,7 @@ export function Logo({
       <span
         aria-hidden="true"
         className={cn(
-          "pointer-events-none absolute transition-opacity duration-500 ease-out",
+          "pointer-events-none absolute transition-opacity duration-500 ease-out dark:opacity-40 dark:group-hover:opacity-60",
           isDark
             ? "-inset-12 opacity-80 blur-3xl group-hover:opacity-100"
             : "-inset-8 opacity-70 blur-2xl group-hover:opacity-100",
@@ -60,7 +60,7 @@ export function Logo({
       <span
         aria-hidden="true"
         className={cn(
-          "pointer-events-none absolute blur-xl",
+          "pointer-events-none absolute blur-xl dark:hidden",
           isDark ? "-inset-6 opacity-100" : "-inset-3 opacity-90",
         )}
         style={{
@@ -70,7 +70,7 @@ export function Logo({
         }}
       />
 
-      {/* Logo itself — drop-shadow gives premium depth */}
+      {/* Logo itself — drop-shadow gives premium depth (light theme) */}
       <Image
         src="/vibha-logo.png"
         alt="Vibha Internationale"
@@ -78,13 +78,29 @@ export function Logo({
         height={height}
         priority={priority}
         className={cn(
-          "relative select-none transition-transform duration-500 ease-out group-hover:scale-[1.015]",
+          "relative select-none transition-transform duration-500 ease-out group-hover:scale-[1.015] dark:hidden",
           isDark
             ? "drop-shadow-[0_8px_28px_rgba(255,255,255,0.35)]"
             : "drop-shadow-[0_6px_18px_rgba(15,76,117,0.22)]",
           imageClassName,
         )}
       />
+
+      {/* Dark theme — white wordmark, no white edge highlights */}
+      <Image
+        src="/vibha-logo-dark.png"
+        alt=""
+        aria-hidden="true"
+        width={width}
+        height={height}
+        priority={priority}
+        className={cn(
+          "relative select-none transition-transform duration-500 ease-out group-hover:scale-[1.015] hidden dark:block",
+          "drop-shadow-[0_4px_14px_rgba(0,0,0,0.45)]",
+          imageClassName,
+        )}
+      />
+
     </span>
   )
 
