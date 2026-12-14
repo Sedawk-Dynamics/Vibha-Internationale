@@ -1,4 +1,6 @@
 import type { Metadata } from "next"
+import Image from "next/image"
+import Link from "next/link"
 import { HomeHero } from "@/components/sections/home/home-hero"
 import { AboutPreview } from "@/components/sections/home/about-preview"
 import { BestSellers } from "@/components/sections/home/best-sellers"
@@ -11,6 +13,17 @@ export const metadata: Metadata = { title: "Home" }
 export default function HomePage() {
   return (
     <>
+      <Link href="/products" aria-label="Explore our products" className="block bg-[#0b1a3a]">
+        <Image
+          src="/home-cover.webp"
+          alt="Vibha Internationale — Advanced brazing solutions for industry: flux powders, flux pastes, aluminium and copper brazing rods, aluminium brazing wires and flux rings"
+          width={1983}
+          height={793}
+          priority
+          sizes="100vw"
+          className="mx-auto h-auto w-full max-w-[1983px]"
+        />
+      </Link>
       <HomeHero />
       <AboutPreview />
       <BestSellers />

@@ -1,5 +1,5 @@
-import Image from "next/image"
 import Link from "next/link"
+import { FitImage } from "@/components/common/fit-image"
 import { ArrowRight, Inbox } from "lucide-react"
 import type { CatalogNode } from "@/lib/products"
 
@@ -127,12 +127,11 @@ export function CatalogTile({
       href={href}
       className="group bg-card border border-border rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:border-vibha-teal/60 transition-all flex flex-col"
     >
-      <div className="relative aspect-4/3 bg-muted overflow-hidden">
-        <Image
+      <div className="relative aspect-3/2 bg-muted overflow-hidden">
+        <FitImage
           src={image ?? "/placeholder.svg"}
           alt={title}
-          fill
-          className="object-cover group-hover:scale-105 transition-transform duration-500"
+          className="group-hover:scale-105 transition-transform duration-500"
           sizes="(min-width: 1280px) 22vw, (min-width: 640px) 40vw, 90vw"
         />
       </div>

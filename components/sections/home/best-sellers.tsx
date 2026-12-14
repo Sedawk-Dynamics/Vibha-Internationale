@@ -1,30 +1,30 @@
-import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight, ChevronRight } from "lucide-react"
 import { Section, SectionHeader } from "@/components/common/section"
 import { LinkButton } from "@/components/common/link-button"
 import { Reveal, RevealStagger, RevealItem } from "@/components/motion/reveal"
 import { site } from "@/lib/site"
+import { FitImage } from "@/components/common/fit-image"
 
 const bestSellers = [
   {
     title: "SU-TA 200 Brazing Wire",
-    image: "/SU-TA-200.webp",
+    image: "/products/su-ta-200/photo-01.webp",
     href: "/products/brazing-filler-metals/aluminium-to-aluminium/flux-injected-cored/su-ta-200",
   },
   {
     title: "SKA-TA/TB 200 Brazing Rod",
-    image: "/SKA-TA2040s-1.webp",
+    image: "/products/ska-ta-tb-200/photo-01.webp",
     href: "/products/brazing-filler-metals/aluminium-to-aluminium/flux-mixed-sintered/ska-ta-tb-200",
   },
   {
     title: "0726 Aluminium Flux Powder",
-    image: "/Flux-0726.jpg",
+    image: "/products/0726-powder/photo-01.webp",
     href: "/products/brazing-fluxes-paste/torch-flux/0726-powder",
   },
   {
     title: "BCuP-2 Copper Brazing Rod",
-    image: "/Solbraze-BCup-2.webp",
+    image: "/products/bcup-2/photo-01.webp",
     href: "/products/brazing-filler-metals/copper-silver-brass/bcup-2",
   },
 ]
@@ -44,13 +44,12 @@ export function BestSellers() {
               href={product.href}
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-vibha-teal hover:shadow-xl"
             >
-              <div className="relative h-48 shrink-0 overflow-hidden bg-muted">
-                <Image
+              <div className="relative aspect-3/2 shrink-0 overflow-hidden bg-muted">
+                <FitImage
                   src={product.image}
                   alt={product.title}
-                  fill
                   sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
               <div className="flex flex-1 flex-col gap-4 p-5">

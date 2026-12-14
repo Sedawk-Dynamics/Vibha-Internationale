@@ -59,25 +59,25 @@ export const productCategories = [
   {
     title: "Aluminum Brazing Alloys",
     href: "/products/brazing-filler-metals/aluminium-to-aluminium",
-    image: "/SKA-TA2040s-1.webp",
+    image: "/categories/aluminium-to-aluminium.webp",
     description: "Aluminium-to-aluminium brazing rods, wires and rings",
   },
   {
     title: "Copper / Silver / Brass Alloys",
     href: "/products/brazing-filler-metals/copper-silver-brass",
-    image: "/Solbraze-BCup-2.webp",
+    image: "/categories/copper-silver-brass.webp",
     description: "BCuP, silicon bronze and silver-bearing brazing alloys",
   },
   {
     title: "Brazing Fluxes & Paste",
     href: "/products/brazing-fluxes-paste",
-    image: "/Flux-0726.jpg",
+    image: "/categories/brazing-fluxes-paste.webp",
     description: "Furnace, torch and paste-form fluxes plus ready-to-use brazing pastes",
   },
   {
     title: "Industrial Cleaning Chemicals",
     href: "/products/cleaning-chemicals",
-    image: "/SU-TA-200.webp",
+    image: "/categories/cleaning-chemicals.webp",
     description: "Degreasers, metal cleaners and protective coatings",
   },
 ] as const

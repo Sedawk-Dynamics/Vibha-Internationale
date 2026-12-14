@@ -64,14 +64,14 @@ export const catalog: CatalogNode[] = [
         name: "Aluminium to Aluminium",
         description:
           "Aluminium-aluminium brazing filler metals in flux-mixed, flux-injected and solid filler formats.",
-        bannerImage: "/alu-brazing-rods-package.webp",
+        bannerImage: "/categories/aluminium-to-aluminium.webp",
         children: [
           {
             slug: "flux-mixed-sintered",
             name: "Flux Mixed / Sintered Brazing Rods & Rings",
             description:
               "Powder-metallurgy aluminium filler rods and rings with non-corrosive flux pre-mixed for consistent, repeatable joints.",
-            bannerImage: "/aluminum-brazing-rods-bundle.jpg",
+            bannerImage: "/categories/flux-mixed-sintered.webp",
             products: [
               {
                 slug: "ska-ta-tb-200",
@@ -80,9 +80,9 @@ export const catalog: CatalogNode[] = [
                 description:
                   "Premium grade potassium fluoroaluminate flux-mixed aluminium brazing filler. Ensures superior joint strength and minimal residue.",
                 images: [
-                  "/alu-brazing-rods-package.webp",
-                  "/aluminum-brazing-rods-bundle.jpg",
-                  "/aluminum-brazing-rods-realistic.jpg",
+                  "/products/ska-ta-tb-200/photo-01.webp",
+                  "/products/ska-ta-tb-200/photo-02.webp",
+                  "/products/ska-ta-tb-200/photo-03.webp",
                 ],
                 highlights: [
                   { label: "Melting Range", value: "560°C - 575°C" },
@@ -112,7 +112,11 @@ export const catalog: CatalogNode[] = [
                 tagline: "Flux Mixed / Sintered",
                 description:
                   "Sintered aluminium brazing filler rod with optimised flux ratio for high-volume torch brazing of aluminium assemblies.",
-                images: ["/SKA-TA2040s-1.webp"],
+                images: [
+                  "/products/ska-ta-tb-2002s/photo-01.webp",
+                  "/products/ska-ta-tb-2002s/photo-02.webp",
+                  "/products/ska-ta-tb-2002s/photo-03.webp",
+                ],
                 highlights: [
                   { label: "Melting Range", value: "—" },
                   { label: "Form Available", value: "Rods / Rings" },
@@ -132,6 +136,9 @@ export const catalog: CatalogNode[] = [
                 description:
                   "Higher-flux variant of the SKA sintered series for demanding aluminium brazing applications.",
                 images: [
+                  "/products/ska-ta-tb-2040s/photo-01.webp",
+                  "/products/ska-ta-tb-2040s/photo-02.webp",
+                  "/products/ska-ta-tb-2040s/photo-03.webp",
                   "/products/ska-ta-tb-2040s/ring-01.png",
                   "/products/ska-ta-tb-2040s/ring-02.png",
                   "/products/ska-ta-tb-2040s/ring-03.png",
@@ -165,7 +172,7 @@ export const catalog: CatalogNode[] = [
             name: "Flux Injected / Cored Filler Wire & Rings",
             description:
               "Seamless flux-cored aluminium brazing wire and rings engineered for automated and high-volume production.",
-            bannerImage: "/alu-brazing-wires-spool.webp",
+            bannerImage: "/categories/flux-injected-cored.webp",
             products: [
               {
                 slug: "su-ta-200",
@@ -174,6 +181,9 @@ export const catalog: CatalogNode[] = [
                 description:
                   "Seamless flux-cored aluminium brazing wire with patented internal flux injection for consistent automated brazing.",
                 images: [
+                  "/products/su-ta-200/photo-01.webp",
+                  "/products/su-ta-200/photo-02.webp",
+                  "/products/su-ta-200/photo-03.webp",
                   "/products/su-ta-200/spool-01.png",
                   "/products/su-ta-200/spool-02.png",
                   "/products/su-ta-200/spool-03.png",
@@ -221,7 +231,11 @@ export const catalog: CatalogNode[] = [
                 tagline: "Flux Injected / Cored",
                 description:
                   "Higher-output flux-cored variant for robotic and inline aluminium brazing cells.",
-                images: ["/SU-TA-200.webp"],
+                images: [
+                  "/products/su-ta-2002s/photo-01.webp",
+                  "/products/su-ta-2002s/photo-02.webp",
+                  "/products/su-ta-2002s/photo-03.webp",
+                ],
                 specs: [{ label: "Product Code", value: "SU-TA 2002s" }],
                 benefits: [
                   "Higher output for inline robotic cells",
@@ -237,6 +251,9 @@ export const catalog: CatalogNode[] = [
                 description:
                   "Flux-cored aluminium brazing wire with enriched flux loading for difficult joints.",
                 images: [
+                  "/products/su-ta-2040s/photo-01.webp",
+                  "/products/su-ta-2040s/photo-02.webp",
+                  "/products/su-ta-2040s/photo-03.webp",
                   "/products/su-ta-2040s/pouch-01.png",
                   "/products/su-ta-2040s/pouch-02.png",
                   "/products/su-ta-2040s/pouch-03.png",
@@ -331,7 +348,7 @@ export const catalog: CatalogNode[] = [
             name: "Solid Filler Wire, Rod & Rings",
             description:
               "Solid aluminium filler metals to AWS A5.10 for TIG, MIG and torch brazing of aluminium alloys.",
-            bannerImage: "/aluminum-wire-coils-industrial.jpg",
+            bannerImage: "/categories/solid-filler.webp",
             products: [
               {
                 slug: "er-4047",
@@ -339,10 +356,7 @@ export const catalog: CatalogNode[] = [
                 tagline: "Solid Filler",
                 description:
                   "AWS A5.10 ER-4047 aluminium-silicon filler with high silicon content for low-temperature welding and brazing of aluminium castings.",
-                images: [
-                  "/aluminum-brazing-wires-realistic.jpg",
-                  "/alu-brazing-wires-spool.webp",
-                ],
+                images: ["/products/er-4047/photo-01.webp"],
                 highlights: [
                   { label: "Melting Range", value: "577°C - 582°C" },
                   { label: "Form Available", value: "TIG Rods / MIG Wire" },
@@ -364,7 +378,7 @@ export const catalog: CatalogNode[] = [
                 tagline: "Solid Filler",
                 description:
                   "AWS A5.10 ER-4043 general-purpose Al-Si filler for welding 6xxx series aluminium alloys.",
-                images: ["/aluminum-brazing-wires-realistic.jpg"],
+                images: ["/products/er-4043/photo-01.webp"],
                 specs: [{ label: "Product Code", value: "ER-4043" }],
                 benefits: [
                   "General-purpose filler for 6xxx alloys",
@@ -379,7 +393,7 @@ export const catalog: CatalogNode[] = [
                 tagline: "Solid Filler",
                 description:
                   "Commercially pure aluminium filler (>99%) for welding 1xxx series aluminium where corrosion resistance is critical.",
-                images: ["/aluminum-brazing-wires-realistic.jpg"],
+                images: ["/products/er-1100/photo-01.webp"],
                 specs: [{ label: "Product Code", value: "ER-1100" }],
                 benefits: [
                   "99% pure aluminium for high purity work",
@@ -389,13 +403,13 @@ export const catalog: CatalogNode[] = [
                 ],
               },
               {
-                slug: "er-5346",
-                name: "ER-5346",
+                slug: "er-5356",
+                name: "ER-5356",
                 tagline: "Solid Filler",
                 description:
                   "Al-Mg solid filler for welding 5xxx series aluminium with excellent strength and corrosion resistance.",
-                images: ["/aluminum-brazing-wires-realistic.jpg"],
-                specs: [{ label: "Product Code", value: "ER-5346" }],
+                images: ["/products/er-5356/photo-01.webp"],
+                specs: [{ label: "Product Code", value: "ER-5356" }],
                 benefits: [
                   "High-strength Al-Mg filler for 5xxx alloys",
                   "Excellent saltwater corrosion resistance",
@@ -412,7 +426,7 @@ export const catalog: CatalogNode[] = [
         name: "Aluminium to Copper",
         description:
           "Specialist filler metals for joining aluminium to copper in HVAC, refrigeration and electrical applications.",
-        bannerImage: "/copper-brazing-rods-metallic.jpg",
+        bannerImage: "/categories/aluminium-to-copper.webp",
         products: [
           {
             slug: "su-tc-150",
@@ -421,6 +435,7 @@ export const catalog: CatalogNode[] = [
             description:
               "Seamless flux-cored brazing wire for joining aluminium to copper, stainless steel and mild steel at low temperatures.",
             images: [
+              "/products/su-tc-150/photo-01.webp",
               "/products/su-tc-150/spool-01.png",
               "/products/su-tc-150/spool-02.png",
               "/products/su-tc-150/spool-03.png",
@@ -498,7 +513,7 @@ export const catalog: CatalogNode[] = [
         name: "Copper / Silver / Brass",
         description:
           "BCuP phos-copper, silicon bronze and silver-bearing alloys for plumbing, refrigeration and precision joining.",
-        bannerImage: "/copper-brazing-process-industrial.jpg",
+        bannerImage: "/categories/copper-silver-brass.webp",
         products: [
           {
             slug: "bcup-2",
@@ -507,6 +522,7 @@ export const catalog: CatalogNode[] = [
             description:
               "Silver-free copper-phosphorus brazing alloy for joining copper-to-copper without flux. Wire / rod / ring formats.",
             images: [
+              "/products/bcup-2/photo-01.webp",
               "/products/bcup-2/rod-01.png",
               "/products/bcup-2/rod-02.png",
               "/products/bcup-2/rod-03.png",
@@ -530,6 +546,7 @@ export const catalog: CatalogNode[] = [
             description:
               "2% silver copper-phosphorus filler with improved ductility and gap-filling. Wire / rod / ring formats.",
             images: [
+              "/products/bcup-6/photo-01.webp",
               "/products/bcup-6/rod-01.png",
               "/products/bcup-6/rod-02.png",
               "/products/bcup-6/rod-03.png",
@@ -552,7 +569,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Copper / Silver / Brass",
             description:
               "Silicon-bronze brazing filler for joining brass, copper and steel with excellent corrosion resistance. Wire / rod / ring formats.",
-            images: ["/copper-brazing-rods-display.webp"],
+            images: ["/products/brass-silicon-bronze/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Silicon Bronze" }],
             benefits: [
               "Joins brass, copper and steel",
@@ -570,14 +587,14 @@ export const catalog: CatalogNode[] = [
     name: "Brazing Fluxes & Metal Paste",
     description:
       "Furnace, torch and paste-form fluxes plus ready-to-use brazing pastes for aluminium, copper, brass, steel and nickel base metals.",
-    bannerImage: "/brazing-flux-powder-realistic.jpg",
+    bannerImage: "/categories/brazing-fluxes-paste.webp",
     children: [
       {
         slug: "furnace-flux",
         name: "Furnace Brazing Flux Powder & Paste",
         description:
           "Non-corrosive furnace brazing fluxes for controlled-atmosphere aluminium brazing lines.",
-        bannerImage: "/aluminum-flux-powder-container-realistic.jpg",
+        bannerImage: "/categories/furnace-flux.webp",
         products: [
           {
             slug: "assty-non-corrosive",
@@ -585,7 +602,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Furnace Brazing Flux",
             description:
               "Non-corrosive potassium fluoroaluminate flux powder for furnace brazing aluminium heat exchangers.",
-            images: ["/aluminum-flux-powder-container-realistic.jpg"],
+            images: ["/products/assty-non-corrosive/photo-01.webp"],
             specs: [{ label: "Product Code", value: "ASSTY" }],
             benefits: [
               "Non-corrosive — no post-braze cleaning",
@@ -600,7 +617,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Furnace Brazing Flux",
             description:
               "Brushable paint-form flux for selective application on furnace-brazed aluminium assemblies.",
-            images: ["/brazing-flux-powder-realistic.jpg"],
+            images: ["/products/paint-flux/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Paint Flux" }],
             benefits: [
               "Brushable for selective joint application",
@@ -615,7 +632,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Furnace Brazing Flux",
             description:
               "Ready-to-spray flux slurry for inline coating of aluminium heat exchanger components.",
-            images: ["/brazing-flux-powder-materials.jpg"],
+            images: ["/products/flux-slurry/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Flux Slurry" }],
             benefits: [
               "Ready-to-spray for inline coating",
@@ -630,7 +647,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Furnace Brazing Flux",
             description:
               "Caesium-modified flux for furnace brazing of high-magnesium aluminium alloys.",
-            images: ["/brazing-flux-powder-realistic.jpg"],
+            images: ["/products/cs-flux/photo-01.webp"],
             specs: [{ label: "Product Code", value: "CS Flux" }],
             benefits: [
               "Caesium-modified for high-magnesium alloys",
@@ -646,7 +663,7 @@ export const catalog: CatalogNode[] = [
         name: "Torch Brazing Flux Powder & Paste",
         description:
           "Powder and paste fluxes for manual torch brazing of aluminium, brass and silver brazing operations.",
-        bannerImage: "/flux-application-brazing-process.jpg",
+        bannerImage: "/categories/torch-flux.webp",
         products: [
           {
             slug: "0726-powder",
@@ -654,7 +671,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Torch Brazing Flux",
             description:
               "Corrosive flux powder containing LiCl, NaCl, KCl, inorganic and complex fluorides — for flame brazing aluminium alloys.",
-            images: ["/Flux-0726.jpg"],
+            images: ["/products/0726-powder/photo-01.webp"],
             specs: [{ label: "Product Code", value: "0726" }],
             benefits: [
               "High-activity flux for flame brazing aluminium",
@@ -699,7 +716,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Torch Brazing Flux",
             description:
               "High-temperature white powder flux for gas welding / brazing of mild steel and copper. Easy removal of residues.",
-            images: ["/brasoflux-281.webp"],
+            images: ["/products/brasoflux-281/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Brasoflux-281" }],
             benefits: [
               "High-temperature flux for steel and copper",
@@ -714,7 +731,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Torch Brazing Flux",
             description:
               "Universal brass / bronze / steel brazing flux. Sodium-free with high activity.",
-            images: ["/brasoflux-291.webp"],
+            images: ["/products/brasoflux-291/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Brasoflux-291" }],
             benefits: [
               "Universal flux for brass / bronze / steel",
@@ -729,7 +746,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Torch Brazing Flux",
             description:
               "General-purpose silver brazing powder flux with excellent capillary action and fluidity. EN1045 FH10.",
-            images: ["/silflux-32.webp"],
+            images: ["/products/silflux-32/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Silflux-32" }],
             benefits: [
               "EN1045 FH10 silver brazing flux",
@@ -744,7 +761,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Torch Brazing Flux",
             description:
               "Low-temperature silver brazing flux that spreads smoothly. Fine fillet joint appearance.",
-            images: ["/silflux-50.webp"],
+            images: ["/products/silflux-50/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Silflux-50" }],
             benefits: [
               "Low-temperature silver brazing flux",
@@ -753,6 +770,70 @@ export const catalog: CatalogNode[] = [
               "Suitable for precision joining",
             ],
           },
+          {
+            slug: "brazepro-102f",
+            name: "BrazePro-102 F — Corrosive Aluminium Flux Powder",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-102 F corrosive flux powder for aluminium brazing.",
+            images: ["/products/brazepro-102f/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-102 F" }],
+          },
+          {
+            slug: "brazepro-102p",
+            name: "BrazePro-102 P — Corrosive Aluminium Paste",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-102 P corrosive flux paste for aluminium brazing.",
+            images: ["/products/brazepro-102p/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-102 P" }],
+          },
+          {
+            slug: "brazepro-201f",
+            name: "BrazePro-201 F — Non-Corrosive Aluminium Powder",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-201 F non-corrosive flux powder for aluminium brazing.",
+            images: ["/products/brazepro-201f/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-201 F" }],
+          },
+          {
+            slug: "brazepro-201p",
+            name: "BrazePro-201 P — Non-Corrosive Aluminium Paste",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-201 P non-corrosive flux paste for aluminium brazing.",
+            images: ["/products/brazepro-201p/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-201 P" }],
+          },
+          {
+            slug: "brazepro-300p",
+            name: "BrazePro-300 P — Non-Corrosive Paint Flux",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-300 P non-corrosive paint flux for brush application.",
+            images: ["/products/brazepro-300p/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-300 P" }],
+          },
+          {
+            slug: "brazepro-309p",
+            name: "BrazePro-309 P — Non-Corrosive Flux Slurry",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-309 P non-corrosive flux slurry.",
+            images: ["/products/brazepro-309p/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-309 P" }],
+          },
+          {
+            slug: "brazepro-408p",
+            name: "BrazePro-408 P — Aluminium Brazing Paste (Al-Si + Flux)",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-408 P aluminium brazing paste combining Al-Si filler metal with flux.",
+            images: ["/products/brazepro-408p/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-408 P" }],
+          },
+          {
+            slug: "brazepro-507p",
+            name: "BrazePro-507 P — Copper Brazing Paste (Cu Metal Paste)",
+            tagline: "Solbraze Torch Brazing Flux",
+            description: "Solbraze BrazePro-507 P copper metal brazing paste.",
+            images: ["/products/brazepro-507p/photo-01.webp"],
+            specs: [{ label: "Product Code", value: "BrazePro-507 P" }],
+          },
         ],
       },
       {
@@ -760,7 +841,7 @@ export const catalog: CatalogNode[] = [
         name: "Brazing / Metal Paste",
         description:
           "Pre-mixed brazing pastes combining filler and flux in syringe or container format for precision application.",
-        bannerImage: "/brazing-paste-metal-joining.jpg",
+        bannerImage: "/categories/brazing-metal-paste.webp",
         products: [
           {
             slug: "al-4045-paste",
@@ -768,7 +849,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Brazing / Metal Paste",
             description:
               "Aluminium brazing paste with AL-4045 filler for furnace brazing of aluminium heat exchanger joints.",
-            images: ["/alu-brazing-paste-syringes.webp"],
+            images: ["/products/aluminium-brazing-paste/photo-01.webp"],
             specs: [{ label: "Product Code", value: "AL-4045" }],
             benefits: [
               "Pre-mixed filler + flux — one-step application",
@@ -783,7 +864,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Brazing / Metal Paste",
             description:
               "Aluminium brazing paste with AL-4047 high-silicon filler for low-temperature aluminium brazing.",
-            images: ["/alu-brazing-paste-syringes.webp"],
+            images: ["/products/aluminium-brazing-paste/photo-01.webp"],
             specs: [{ label: "Product Code", value: "AL-4047" }],
             benefits: [
               "High-silicon filler, lower melt temperature",
@@ -798,7 +879,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Brazing / Metal Paste",
             description:
               "Copper-based brazing paste for furnace brazing of copper and copper alloy joints.",
-            images: ["/copper-brazing-rods-display.webp"],
+            images: ["/products/copper-brazing-paste/photo-01.webp"],
             specs: [{ label: "Product Code", value: "Copper Paste" }],
             benefits: [
               "Pre-mixed for furnace brazing",
@@ -813,7 +894,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Brazing / Metal Paste",
             description:
               "Nickel-chromium-boron brazing paste (BNi-2) for high-temperature joints in stainless steel.",
-            images: ["/brazing-paste-metal-joining.jpg"],
+            images: ["/products/bni2-paste/photo-01.webp"],
             specs: [{ label: "Product Code", value: "BNi-2" }],
             benefits: [
               "Ni-Cr-B paste for high-temperature joints",
@@ -828,7 +909,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Brazing / Metal Paste",
             description:
               "Phosphorus-bearing nickel brazing paste (BNi-7) for honeycomb structures and turbine components.",
-            images: ["/brazing-paste-metal-joining.jpg"],
+            images: ["/products/bni7-paste/photo-01.webp"],
             specs: [{ label: "Product Code", value: "BNi-7" }],
             benefits: [
               "Phosphorus-bearing for honeycomb structures",
@@ -843,7 +924,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Brazing / Metal Paste",
             description:
               "Nickel-chromium brazing paste (BNi-12) for vacuum brazing of stainless steel components.",
-            images: ["/brazing-paste-metal-joining.jpg"],
+            images: ["/products/bni12-paste/photo-01.webp"],
             specs: [{ label: "Product Code", value: "BNi-12" }],
             benefits: [
               "Ni-Cr paste for vacuum brazing",
@@ -858,7 +939,7 @@ export const catalog: CatalogNode[] = [
             tagline: "Brazing / Metal Paste",
             description:
               "Specialty nickel brazing paste (BNi-15) for high-strength aerospace and medical brazing.",
-            images: ["/brazing-paste-metal-joining.jpg"],
+            images: ["/products/bni15-paste/photo-01.webp"],
             specs: [{ label: "Product Code", value: "BNi-15" }],
             benefits: [
               "Specialty paste for aerospace and medical",
@@ -876,7 +957,7 @@ export const catalog: CatalogNode[] = [
     name: "Industrial Cleaning Chemicals",
     description:
       "Eco-friendly degreasers, metal cleaners and protective coatings for surface preparation and post-braze finishing.",
-    bannerImage: "/polyklin-metal-cleaner.webp",
+    bannerImage: "/categories/cleaning-chemicals.webp",
     products: [
       {
         slug: "val-1200",
@@ -884,7 +965,7 @@ export const catalog: CatalogNode[] = [
         tagline: "Cleaning Chemicals",
         description:
           "Water-based, inhibited, pre-soak alkaline cleaner. Safe on metals, eco-friendly, non-flammable, rust inhibitive.",
-        images: ["/polyklin-rust-remover.webp"],
+        images: ["/products/val-1200/photo-01.webp"],
         specs: [{ label: "Product Code", value: "VAL-1200" }],
         benefits: [
           "Water-based, non-flammable cleaner",
@@ -899,7 +980,7 @@ export const catalog: CatalogNode[] = [
         tagline: "Cleaning Chemicals",
         description:
           "Highly concentrated metal cleaner and shiner. Biodegradable, non-toxic, non-hazardous, non-flammable.",
-        images: ["/polyklin-metal-cleaner.webp"],
+        images: ["/products/vac-3200/photo-01.webp"],
         specs: [{ label: "Product Code", value: "VAC-3200" }],
         benefits: [
           "Concentrated metal cleaner and shiner",
@@ -914,7 +995,7 @@ export const catalog: CatalogNode[] = [
         tagline: "Cleaning Chemicals",
         description:
           "Specialised aluminium cleaner and brightener for post-braze finishing of aluminium components.",
-        images: ["/eniklin-ultrasonic.webp"],
+        images: ["/products/vac-5200/photo-01.webp"],
         specs: [{ label: "Product Code", value: "VAC-5200" }],
         benefits: [
           "Specialised aluminium brightener",
@@ -929,7 +1010,7 @@ export const catalog: CatalogNode[] = [
         tagline: "Cleaning Chemicals",
         description:
           "Cross-linked urethane-based clear lacquer coating with abrasion and heat resistance for finished metal surfaces.",
-        images: ["/puf-coating-103.webp"],
+        images: ["/products/puf-103/photo-01.webp"],
         specs: [{ label: "Product Code", value: "PUF 103" }],
         benefits: [
           "Clear urethane lacquer — no colour change",
@@ -944,7 +1025,7 @@ export const catalog: CatalogNode[] = [
         tagline: "Cleaning Chemicals",
         description:
           "Silver-pigmented anti-corrosive coating for outdoor and industrial metal surfaces.",
-        images: ["/puf-coating-103.webp"],
+        images: ["/products/paracoat-silver/photo-01.webp"],
         specs: [{ label: "Product Code", value: "Paracoat Silver" }],
         benefits: [
           "Silver-pigmented anti-corrosive coating",

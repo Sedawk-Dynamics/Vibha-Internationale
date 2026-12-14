@@ -4,6 +4,7 @@ import Image from "next/image"
 import { useEffect, useRef, useState } from "react"
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react"
 import { cn } from "@/lib/utils"
+import { FitImage } from "@/components/common/fit-image"
 
 interface ProductGalleryProps {
   images: string[]
@@ -53,7 +54,7 @@ export function ProductGallery({
     <div>
       {/* Main viewport */}
       <div
-        className="relative aspect-square rounded-lg overflow-hidden bg-muted border border-border group"
+        className="relative aspect-4/3 rounded-lg overflow-hidden bg-muted border border-border group"
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
@@ -76,33 +77,16 @@ export function ProductGallery({
                 i === active && "animate-slide-zoom",
               )}
             >
-              <Image
+              <FitImage
                 src={src}
                 alt={`${alt} — image ${i + 1}`}
-                fill
-                className="object-cover transition-transform duration-700 ease-out group-hover:scale-125"
+                className="transition-transform duration-700 ease-out group-hover:scale-125"
                 sizes="(min-width: 1024px) 40vw, 90vw"
                 priority={i === 0}
               />
             </div>
           </div>
         ))}
-
-        {/* Caption overlay */}
-        {(captionTitle || captionSubtitle) && (
-          <div className="absolute inset-x-0 bottom-0 z-20 bg-linear-to-t from-black/75 via-black/40 to-transparent px-5 pt-12 pb-4 text-white pointer-events-none">
-            {captionSubtitle && (
-              <p className="text-[11px] uppercase tracking-[0.15em] font-semibold text-white/85 mb-1">
-                {captionSubtitle}
-              </p>
-            )}
-            {captionTitle && (
-              <h3 className="text-lg md:text-xl font-bold leading-tight drop-shadow">
-                {captionTitle}
-              </h3>
-            )}
-          </div>
-        )}
 
         {/* Counter pill */}
         {slides.length > 1 && (
@@ -165,6 +149,22 @@ export function ProductGallery({
           </div>
         )}
       </div>
+
+      {/* Caption — below the photo so it never covers product labels */}
+      {(captionTitle || captionSubtitle) && (
+        <div className="mt-3 px-1">
+          {captionSubtitle && (
+            <p className="text-[11px] uppercase tracking-[0.15em] font-semibold text-muted-foreground">
+              {captionSubtitle}
+            </p>
+          )}
+          {captionTitle && (
+            <p className="text-sm font-semibold text-foreground leading-tight mt-0.5">
+              {captionTitle}
+            </p>
+          )}
+        </div>
+      )}
 
       {/* Thumbnails */}
       {slides.length > 1 && (

@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react"
 import Link from "next/link"
-import Image from "next/image"
+import { FitImage } from "@/components/common/fit-image"
 import { usePathname } from "next/navigation"
 import { Menu, X, ChevronDown, Phone, Mail, ShoppingCart } from "lucide-react"
 import { Logo } from "@/components/brand/logo"
@@ -199,13 +199,12 @@ export function Navbar() {
                 {productCategories.map((product) => (
                   <Link key={product.href} href={product.href} onClick={closeAllMenus} className="group">
                     <div className="flex flex-col h-full bg-muted/40 rounded-lg overflow-hidden border border-border hover:border-vibha-teal hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">
-                      <div className="relative h-36 overflow-hidden bg-muted">
-                        <Image
+                      <div className="relative h-44 overflow-hidden bg-muted">
+                        <FitImage
                           src={product.image}
                           alt={product.title}
-                          fill
                           sizes="(min-width: 1024px) 30vw, 90vw"
-                          className="object-cover group-hover:scale-105 transition-transform duration-500"
+                          className="group-hover:scale-105 transition-transform duration-500"
                         />
                       </div>
                       <div className="p-4">
